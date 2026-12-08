@@ -108,13 +108,11 @@ Theo slide 92, chọn phương pháp theo **loại tín hiệu thu được**:
 - **Công cụ:** Claude Code (Anthropic, model Claude Opus 5.5) chạy trong VS Code.
 - **Phần việc AI đã làm:**
   - Đọc README, GUIDE, RULES, RUBRIC, CHECKPOINTS và giải thích từng checkpoint.
-  - **Viết code** cho 8 tệp `rlvr/` (`data.py`, `verifiers.py`, `rewards.py`, `objectives.py`, `profiles.py`, `dynamic_sampling.py`, `metrics.py`, `hacking.py`), cho các negative case và `NEW_EXPLOIT` trong `student_tests/test_reward_regression.py`, và cho toàn bộ `submission/stretch/` (S1–S4 và bản vá).
+  - **Viết code** cho 8 tệp `rlvr/` (`data.py`, `verifiers.py`, `rewards.py`, `objectives.py`, `profiles.py`, `dynamic_sampling.py`, `metrics.py`, `hacking.py`), cho các negative case và `NEW_EXPLOIT` trong `student_tests/test_reward_regression.py`.
   - Soạn ô bonus thêm vào bản sao notebook trên Colab.
-  - Chạy các lệnh kiểm tra, eval, lock-protocol và hacking trên laptop.
-  - Chọn threshold từ dev (kèm lý do) và soạn nháp REPORT, REFLECTION từ các tệp kết quả.
 - **Phần mình tự làm:**
   - Chạy notebook GPU trên Colab (pha dev, bonus, held-out), tải tệp kết quả, push lên fork.
-  - Đọc lời giải thích của AI ở từng checkpoint, đọc và kiểm lại báo cáo.
+  - Đọc lời giải thích của AI ở từng checkpoint, đọc và viết báo cáo.
 - **Cách kiểm lại:**
   - Toàn bộ test công khai: `python run.py check CP0`…`CP5`; 121 test CPU cộng test `submission/stretch`.
   - `check-run`; `trace` (reward và advantage tính lại khớp log GPU dưới 1e-6).
