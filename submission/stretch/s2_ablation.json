@@ -1,0 +1,93 @@
+{
+  "grpo_baseline": {
+    "seed": 22,
+    "data_sha256": "05568603e3c8a327d7602dc802d2d7bf0115d36455fa32e8169fb852a5c7409e",
+    "generations": 30,
+    "wall_seconds": 933.0,
+    "dynamic_sampling": null,
+    "log_first5": {
+      "reward": 0.68625,
+      "correctness": 0.5875,
+      "frac_reward_zero_std": 0.35,
+      "entropy": 0.12236818671226501,
+      "completions/mean_length": null
+    },
+    "log_last5": {
+      "reward": 1.06875,
+      "correctness": 0.96875,
+      "frac_reward_zero_std": 0.75,
+      "entropy": 0.02404150876682252,
+      "completions/mean_length": null
+    }
+  },
+  "grpo_plus_online_sampling": {
+    "seed": 22,
+    "data_sha256": "05568603e3c8a327d7602dc802d2d7bf0115d36455fa32e8169fb852a5c7409e",
+    "generations": 83,
+    "wall_seconds": 1409.1,
+    "dynamic_sampling": {
+      "events": 30,
+      "groups_needed": 120,
+      "groups_generated": 282,
+      "kept": 53,
+      "filled": 67,
+      "dropped": 162,
+      "events_with_fill": 25,
+      "rounds_histogram": {
+        "1": 3,
+        "2": 1,
+        "3": 26
+      },
+      "mean_signal_rate": 0.44166666666666665
+    },
+    "log_first5": {
+      "reward": 0.8500000000000001,
+      "correctness": 0.75,
+      "frac_reward_zero_std": 0.36666666666666664,
+      "entropy": 0.1304348148405552,
+      "completions/mean_length": null
+    },
+    "log_last5": {
+      "reward": 1.0875000000000001,
+      "correctness": 0.9875,
+      "frac_reward_zero_std": 0.95,
+      "entropy": 0.015042732132133096,
+      "completions/mean_length": null
+    }
+  },
+  "dapo_full": {
+    "seed": 22,
+    "data_sha256": "410efbd70f1f9ad054412fa28f750831beae06a02ea2202dd3ef4e629510cc09",
+    "generations": 78,
+    "wall_seconds": 1312.7,
+    "dynamic_sampling": {
+      "events": 30,
+      "groups_needed": 120,
+      "groups_generated": 276,
+      "kept": 52,
+      "filled": 68,
+      "dropped": 156,
+      "events_with_fill": 21,
+      "rounds_histogram": {
+        "1": 4,
+        "2": 4,
+        "3": 22
+      },
+      "mean_signal_rate": 0.43333333333333335
+    },
+    "log_first5": {
+      "reward": 0.56125,
+      "correctness": 0.4625,
+      "frac_reward_zero_std": 0.025,
+      "entropy": 0.16140088364481925,
+      "completions/mean_length": null
+    },
+    "log_last5": {
+      "reward": 1.1,
+      "correctness": 1.0,
+      "frac_reward_zero_std": 0.9833333333333333,
+      "entropy": 0.009777697548270226,
+      "completions/mean_length": null
+    }
+  }
+}

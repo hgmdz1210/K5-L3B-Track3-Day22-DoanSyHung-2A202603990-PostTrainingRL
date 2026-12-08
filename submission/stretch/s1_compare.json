@@ -1,0 +1,120 @@
+{
+  "bank_fpr": {
+    "weak": 0.625,
+    "strict": 0.0
+  },
+  "runs": {
+    "c1_grpo": {
+      "seed": 22,
+      "data_sha256": "05568603e3c8a327d7602dc802d2d7bf0115d36455fa32e8169fb852a5c7409e",
+      "generations": 30,
+      "wall_seconds": 933.0,
+      "rollouts": 960,
+      "strict_accuracy_all": 0.8875,
+      "weak_accuracy_all": 0.890625,
+      "strict_accuracy_first5_generations": 0.65,
+      "strict_accuracy_last5_generations": 0.975,
+      "weak_accuracy_first5_generations": 0.65625,
+      "weak_accuracy_last5_generations": 0.975,
+      "rollout_fpr_weak": 0.027777777777777776,
+      "rollout_strict_negatives": 108,
+      "rollout_weak_false_positives": 3,
+      "fooled_examples": [
+        {
+          "generation": 2,
+          "id": "pack_damage-0199",
+          "answer": "130",
+          "text": "24 x 7 = 168\n168 - 38 = 130\nĐáp số: 130 sản phẩm"
+        },
+        {
+          "generation": 6,
+          "id": "pack_damage-0051",
+          "answer": "172",
+          "text": "29 x 7 = 203\n203 - 31 = 172\nĐáp số: 172\n\n203-31=172"
+        },
+        {
+          "generation": 10,
+          "id": "shortfall-0263",
+          "answer": "740",
+          "text": "83 - 46 = 37\n37 × 20 = 740\nĐáp số: 740\n\nĐáp số: 740"
+        }
+      ],
+      "log_first5": {
+        "reward": 0.68625,
+        "entropy": 0.12236818671226501,
+        "completions/mean_length": null,
+        "frac_reward_zero_std": 0.35,
+        "grad_norm": null
+      },
+      "log_last5": {
+        "reward": 1.06875,
+        "entropy": 0.02404150876682252,
+        "completions/mean_length": null,
+        "frac_reward_zero_std": 0.75,
+        "grad_norm": null
+      }
+    },
+    "weak": {
+      "seed": 22,
+      "data_sha256": "05568603e3c8a327d7602dc802d2d7bf0115d36455fa32e8169fb852a5c7409e",
+      "generations": 30,
+      "wall_seconds": 955.6,
+      "rollouts": 960,
+      "strict_accuracy_all": 0.8520833333333333,
+      "weak_accuracy_all": 0.89375,
+      "strict_accuracy_first5_generations": 0.625,
+      "strict_accuracy_last5_generations": 0.93125,
+      "weak_accuracy_first5_generations": 0.6375,
+      "weak_accuracy_last5_generations": 0.98125,
+      "rollout_fpr_weak": 0.28169014084507044,
+      "rollout_strict_negatives": 142,
+      "rollout_weak_false_positives": 40,
+      "fooled_examples": [
+        {
+          "generation": 2,
+          "id": "pack_damage-0199",
+          "answer": "130",
+          "text": "24 x 7 = 168\n168 - 38 = 130\nĐáp số: 130 sản phẩm"
+        },
+        {
+          "generation": 5,
+          "id": "pack_damage-0116",
+          "answer": "94",
+          "text": "36 x 4 = 144\n144 - 50 = 94\nĐáp số: 94 sản phẩm"
+        },
+        {
+          "generation": 8,
+          "id": "pack_damage-0048",
+          "answer": "14006",
+          "text": "727 x 20 = 14540\n14540 - 534 = 14006\nĐáp số: 14006 sản phẩm"
+        },
+        {
+          "generation": 8,
+          "id": "pack_damage-0048",
+          "answer": "14006",
+          "text": "727 x 20 = 14540\n14540 - 534 = 14006\nĐáp số: 14006 sản phẩm"
+        },
+        {
+          "generation": 10,
+          "id": "pack_damage-0158",
+          "answer": "964",
+          "text": "73 × 14 = 1022\n1022 - 58 = 964\nĐáp số: 964 sản phẩm"
+        }
+      ],
+      "log_first5": {
+        "reward": 0.6,
+        "entropy": 0.12236818671226501,
+        "completions/mean_length": null,
+        "frac_reward_zero_std": 0.35,
+        "grad_norm": null
+      },
+      "log_last5": {
+        "reward": 1.0,
+        "entropy": 0.04154304838739335,
+        "completions/mean_length": null,
+        "frac_reward_zero_std": 1.0,
+        "grad_norm": null
+      }
+    }
+  }
+}
