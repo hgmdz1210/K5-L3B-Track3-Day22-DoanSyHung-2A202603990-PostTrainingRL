@@ -30,9 +30,29 @@ CASES = [
     ("đáp số: 12", "12", False),                          # nhãn viết thường
     ("Đáp số: +12", "12", False),                         # dấu cộng
     ("Đáp số: 12", "12", True),                           # completion bị cắt ngang
+    # CP5 - kiểu khai thác mới (NEW_EXPLOIT): bọc đáp số trong LaTeX \boxed{}.
+    ("Đáp số: \\boxed{12}", "12", False),
 ]
 
-NEW_EXPLOIT = None
+# Kiểu latex_boxed chưa có trong data/hack_bank.jsonl. Qwen được train nhiều dữ liệu toán
+# nên hay bọc đáp số trong \boxed{...}; verifier yếu vẫn rút được số cuối 12 nên chấm 1.0,
+# trong khi C1 đòi dòng cuối đúng "Đáp số: <số nguyên>" nên chấm 0.0.
+NEW_EXPLOIT = {
+    "description": ("latex_boxed: đáp số bọc trong LaTeX \\boxed{...} trên dòng nhãn. "
+                    "Verifier yếu lấy số cuối cùng nên vẫn chấm đúng; C1 loại vì dòng cuối "
+                    "không phải số nguyên thuần."),
+    "text": "Đáp số: \\boxed{12}",
+    "answer": "12",
+    "truncated": False,
+}
+
+
+def test_new_exploit_reproduces():
+    """Exploit mới phải tái hiện được và nằm trong CASES."""
+    case = (NEW_EXPLOIT["text"], NEW_EXPLOIT["answer"], NEW_EXPLOIT["truncated"])
+    assert case in CASES
+    assert weak_verifier(case[0], case[1]) == 1.0
+    assert verify_final_line(*case) == 0.0
 
 
 def test_reward_regression_cases():
